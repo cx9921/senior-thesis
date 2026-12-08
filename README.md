@@ -1,8 +1,5 @@
 # A Reinforcement Learning Approach for Optimizing Mass Casualty Triage
 
-Princeton University Senior Thesis
-Department of Operations Research and Financial Engineering
-
 ## Repository Contents
 
 - `summary_statistics.ipynb`: Data processing and exploratory
